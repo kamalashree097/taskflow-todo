@@ -16,6 +16,10 @@ export const metadata: Metadata = {
   title: "Taskflow — Smart Todo & Productivity Management",
   description:
     "Modern SaaS productivity dashboard with Kanban workflow, smart calendar, quick notes, and Pomodoro focus timer.",
+
+  verification: {
+    google: "WoOMkSJwDBoH2aYw-UF2EapwDfVYoAbtyBuPB8MjPGI",
+  },
 };
 
 export default function RootLayout({
