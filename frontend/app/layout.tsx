@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+
 import { ThemeProvider } from "@/context/ThemeContext";
 import { ToastProvider } from "@/components/ToastProvider";
 import { AuthProvider } from "@/context/AuthContext";
@@ -13,17 +14,17 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://taskflow-todo-topaz.vercel.app"),
+
   title: "Taskora | Smart Todo & Productivity Management",
+
   description:
     "Taskora is your smart productivity hub to manage daily tasks, organize projects, track progress, take quick notes, and stay focused.",
 
   applicationName: "Taskora",
 
   icons: {
-    icon: [
-      { url: "/favicon.ico" },
-      { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
-    ],
+    icon: "/favicon.ico",
     apple: "/apple-icon.png",
   },
 
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     title: "Taskora | Smart Todo & Productivity Management",
     description: "Plan, track and complete your daily tasks with Taskora.",
     siteName: "Taskora",
-    url: "https://taskflow-todo-topaz.vercel.app",
+    url: "/",
     type: "website",
     images: [
       {
@@ -63,3 +64,23 @@ export const metadata: Metadata = {
     google: "WoOMkSJwDBoH2aYw-UF2EapwDfVYoAbtyBuPB8MjPGI",
   },
 };
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" suppressHydrationWarning>
+      <body className={`${plusJakarta.className} antialiased`}>
+        <ThemeProvider>
+          <ToastProvider>
+            <AuthProvider>
+              <TaskProvider>{children}</TaskProvider>
+            </AuthProvider>
+          </ToastProvider>
+        </ThemeProvider>
+      </body>
+    </html>
+  );
+}
