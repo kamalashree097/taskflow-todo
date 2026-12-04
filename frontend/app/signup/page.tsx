@@ -45,7 +45,7 @@ export default function SignupPage() {
 
     if (!isConfigured) {
       setError(
-        "Supabase credentials are missing. Configure frontend/.env.local before signing up."
+        "Supabase credentials are missing. Configure frontend/.env.local before signing up.",
       );
       return;
     }
@@ -87,14 +87,19 @@ export default function SignupPage() {
       }
 
       if (data.session) {
-        showToast("Account created! Welcome to Taskflow.", "success");
+        showToast("Account created! Welcome to Taskora.", "success");
         router.replace("/dashboard");
       } else {
         setConfirmationSent(true);
-        showToast("Verification email sent! Please check your inbox.", "success");
+        showToast(
+          "Verification email sent! Please check your inbox.",
+          "success",
+        );
       }
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Failed to create account.");
+      setError(
+        err instanceof Error ? err.message : "Failed to create account.",
+      );
     } finally {
       setSubmitting(false);
     }
@@ -109,7 +114,7 @@ export default function SignupPage() {
           </div>
           <div>
             <span className="block text-lg font-extrabold text-[var(--tf-text)]">
-              Taskflow
+              Taskora
             </span>
             <span className="block text-xs text-[var(--tf-text-muted)]">
               Smart Todo &amp; Productivity Management
@@ -144,8 +149,8 @@ export default function SignupPage() {
               Check your email to confirm
             </h2>
             <p className="mt-1 text-xs leading-relaxed text-emerald-700 dark:text-emerald-300">
-              We sent a confirmation link to <strong>{email}</strong>. Once confirmed,
-              you can sign in to your Taskflow dashboard.
+              We sent a confirmation link to <strong>{email}</strong>. Once
+              confirmed, you can sign in to your Taskora dashboard.
             </p>
             <Link
               href="/login"
@@ -217,7 +222,9 @@ export default function SignupPage() {
                     type="button"
                     onClick={() => setShowPassword((s) => !s)}
                     className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg p-1 text-[var(--tf-text-muted)] hover:text-[var(--tf-text)]"
-                    aria-label={showPassword ? "Hide password" : "Show password"}
+                    aria-label={
+                      showPassword ? "Hide password" : "Show password"
+                    }
                   >
                     {showPassword ? (
                       <EyeOff className="h-4 w-4" />

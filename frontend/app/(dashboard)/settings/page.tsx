@@ -211,7 +211,9 @@ export default function SettingsPage() {
               <Sun className="h-5 w-5" />
             </div>
             <div>
-              <p className="text-sm font-bold text-[var(--tf-text)]">Light Mode</p>
+              <p className="text-sm font-bold text-[var(--tf-text)]">
+                Light Mode
+              </p>
               <p className="text-xs text-[var(--tf-text-muted)]">
                 Clean white cards &amp; soft lavender accents
               </p>
@@ -231,7 +233,9 @@ export default function SettingsPage() {
               <Moon className="h-5 w-5" />
             </div>
             <div>
-              <p className="text-sm font-bold text-[var(--tf-text)]">Dark Mode</p>
+              <p className="text-sm font-bold text-[var(--tf-text)]">
+                Dark Mode
+              </p>
               <p className="text-xs text-[var(--tf-text-muted)]">
                 Low-glare slate surface for night focus
               </p>
@@ -251,7 +255,8 @@ export default function SettingsPage() {
               Password &amp; Security
             </h2>
             <p className="mt-0.5 text-xs text-[var(--tf-text-muted)]">
-              Update your password directly or request a Supabase password reset email.
+              Update your password directly or request a Supabase password reset
+              email.
             </p>
           </div>
           <button
@@ -302,7 +307,7 @@ export default function SettingsPage() {
       <section className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-rose-200 bg-rose-50/50 p-6 dark:border-rose-500/30 dark:bg-rose-500/10">
         <div>
           <h2 className="text-base font-bold text-rose-900 dark:text-rose-200">
-            Sign Out of Taskflow
+            Sign Out of Taskora
           </h2>
           <p className="text-xs text-rose-700 dark:text-rose-300">
             End your current session on this browser.

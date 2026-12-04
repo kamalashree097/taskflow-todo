@@ -1,4 +1,4 @@
-# Taskflow — Smart Todo & Productivity Management System
+# Taskora — Smart Todo & Productivity Management System
 
 A full-stack SaaS productivity application featuring a 3-column drag-and-drop Kanban board, monthly calendar, task analytics, persistent quick notes, and a Pomodoro focus timer.
 
@@ -38,7 +38,9 @@ taskflow-todo/
 ## 2. Configure Environment Variables
 
 ### Backend (`backend/.env`)
+
 Copy `backend/.env.example` to `backend/.env`:
+
 ```env
 SUPABASE_URL=https://your-project-id.supabase.co
 SUPABASE_ANON_KEY=your-supabase-anon-key
@@ -46,7 +48,9 @@ CORS_ORIGINS=http://localhost:3000,http://127.0.0.1:3000
 ```
 
 ### Frontend (`frontend/.env.local`)
+
 Copy `frontend/.env.local.example` to `frontend/.env.local`:
+
 ```env
 NEXT_PUBLIC_SUPABASE_URL=https://your-project-id.supabase.co
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your-supabase-anon-key
@@ -70,6 +74,7 @@ uvicorn main:app --reload --host 127.0.0.1 --port 8000
 ```
 
 Run backend tests:
+
 ```bash
 pytest -v
 ```

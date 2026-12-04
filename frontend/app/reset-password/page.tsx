@@ -44,7 +44,9 @@ export default function ResetPasswordPage() {
     e.preventDefault();
     if (submitting) return;
     if (!isSupabaseConfigured) {
-      setError("Supabase credentials are not configured in frontend/.env.local.");
+      setError(
+        "Supabase credentials are not configured in frontend/.env.local.",
+      );
       return;
     }
 
@@ -57,7 +59,7 @@ export default function ResetPasswordPage() {
           : undefined;
       const { error: resetErr } = await supabase.auth.resetPasswordForEmail(
         email.trim(),
-        { redirectTo }
+        { redirectTo },
       );
       if (resetErr) {
         setError(resetErr.message);
@@ -66,7 +68,9 @@ export default function ResetPasswordPage() {
       setSent(true);
       showToast("Password reset link sent!", "success");
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Failed to send reset link.");
+      setError(
+        err instanceof Error ? err.message : "Failed to send reset link.",
+      );
     } finally {
       setSubmitting(false);
     }
@@ -93,7 +97,9 @@ export default function ResetPasswordPage() {
       showToast("Password updated! Redirecting to dashboard...", "success");
       router.replace("/dashboard");
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Failed to update password.");
+      setError(
+        err instanceof Error ? err.message : "Failed to update password.",
+      );
     } finally {
       setSubmitting(false);
     }
@@ -107,7 +113,7 @@ export default function ResetPasswordPage() {
             <Sparkles className="h-5 w-5" />
           </div>
           <span className="text-lg font-extrabold text-[var(--tf-text)]">
-            Taskflow
+            Taskora
           </span>
         </div>
 

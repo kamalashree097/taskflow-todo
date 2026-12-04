@@ -40,7 +40,7 @@ export default function LoginPage() {
 
     if (!isConfigured) {
       setError(
-        "Supabase credentials are missing. Copy frontend/.env.local.example to frontend/.env.local and add your Supabase URL and Anon Key."
+        "Supabase credentials are missing. Copy frontend/.env.local.example to frontend/.env.local and add your Supabase URL and Anon Key.",
       );
       return;
     }
@@ -64,11 +64,11 @@ export default function LoginPage() {
         return;
       }
 
-      showToast("Welcome back to Taskflow!", "success");
+      showToast("Welcome back to Taskora!", "success");
       router.replace("/dashboard");
     } catch (err) {
       setError(
-        err instanceof Error ? err.message : "Unable to sign in right now."
+        err instanceof Error ? err.message : "Unable to sign in right now.",
       );
     } finally {
       setSubmitting(false);
@@ -86,22 +86,26 @@ export default function LoginPage() {
                 <Sparkles className="h-5 w-5" />
               </div>
               <span className="text-xl font-extrabold tracking-tight">
-                Taskflow
+                Taskora
               </span>
             </div>
             <h1 className="mt-8 text-2xl font-extrabold leading-snug">
               Organize your workflow. Focus on what matters.
             </h1>
             <p className="mt-3 text-sm leading-relaxed text-violet-100">
-              Manage Kanban boards, track deadlines on your calendar, capture quick
-              notes, and run deep-focus Pomodoro sprints in one unified workspace.
+              Manage Kanban boards, track deadlines on your calendar, capture
+              quick notes, and run deep-focus Pomodoro sprints in one unified
+              workspace.
             </p>
           </div>
 
           <div className="rounded-2xl bg-white/10 p-4 text-xs text-violet-100 backdrop-blur-xs">
-            <p className="font-semibold text-white">Enterprise-grade isolation</p>
+            <p className="font-semibold text-white">
+              Enterprise-grade isolation
+            </p>
             <p className="mt-1">
-              Secured by Supabase Authentication and PostgreSQL Row Level Security.
+              Secured by Supabase Authentication and PostgreSQL Row Level
+              Security.
             </p>
           </div>
         </div>
@@ -113,7 +117,7 @@ export default function LoginPage() {
               <Sparkles className="h-4 w-4" />
             </div>
             <span className="text-lg font-extrabold text-[var(--tf-text)]">
-              Taskflow
+              Taskora
             </span>
           </div>
 
@@ -131,8 +135,8 @@ export default function LoginPage() {
                 <p className="font-bold">Supabase configuration required</p>
                 <p className="mt-0.5">
                   Copy <code>frontend/.env.local.example</code> to{" "}
-                  <code>frontend/.env.local</code> and fill in your Supabase URL and
-                  Anon Key.
+                  <code>frontend/.env.local</code> and fill in your Supabase URL
+                  and Anon Key.
                 </p>
               </div>
             </div>

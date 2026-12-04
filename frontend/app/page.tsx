@@ -26,7 +26,7 @@ export default function HomePage() {
         </div>
         <div className="flex items-center gap-2 text-sm font-semibold">
           <Loader2 className="h-4 w-4 animate-spin text-violet-600" />
-          <span>Loading Taskflow...</span>
+          <span>Loading Taskora...</span>
         </div>
       </div>
     </div>

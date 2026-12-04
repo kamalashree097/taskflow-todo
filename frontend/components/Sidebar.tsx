@@ -58,7 +58,7 @@ export function Sidebar({ mobileOpen, onCloseMobile }: SidebarProps) {
             </div>
             <div>
               <span className="block text-lg font-extrabold tracking-tight text-[var(--tf-text)]">
-                Taskflow
+                Taskora
               </span>
               <span className="block text-[11px] font-medium text-violet-600 dark:text-violet-400">
                 Smart Workspace
