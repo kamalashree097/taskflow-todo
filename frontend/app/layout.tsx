@@ -13,9 +13,20 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Taskflow — Smart Todo & Productivity Management",
+  title: "Taskora | Smart Todo & Productivity Management",
   description:
-    "Modern SaaS productivity dashboard with Kanban workflow, smart calendar, quick notes, and Pomodoro focus timer.",
+    "Taskora is your smart productivity hub to manage daily tasks, organize projects, track progress, take quick notes, and stay focused.",
+
+  applicationName: "Taskora",
+
+  keywords: [
+    "Taskora",
+    "Task Management",
+    "Todo App",
+    "Productivity",
+    "Task Planner",
+    "Daily Task Organizer",
+  ],
 
   verification: {
     google: "WoOMkSJwDBoH2aYw-UF2EapwDfVYoAbtyBuPB8MjPGI",
