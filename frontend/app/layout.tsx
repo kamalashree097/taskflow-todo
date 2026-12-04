@@ -19,6 +19,37 @@ export const metadata: Metadata = {
 
   applicationName: "Taskora",
 
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: "/apple-icon.png",
+  },
+
+  openGraph: {
+    title: "Taskora | Smart Todo & Productivity Management",
+    description: "Plan, track and complete your daily tasks with Taskora.",
+    siteName: "Taskora",
+    url: "https://taskflow-todo-topaz.vercel.app",
+    type: "website",
+    images: [
+      {
+        url: "/taskora-og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Taskora - Plan, Track, Complete",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Taskora | Smart Todo & Productivity Management",
+    description: "Your smart productivity workspace.",
+    images: ["/taskora-og-image.jpg"],
+  },
+
   keywords: [
     "Taskora",
     "Task Management",
@@ -32,23 +63,3 @@ export const metadata: Metadata = {
     google: "WoOMkSJwDBoH2aYw-UF2EapwDfVYoAbtyBuPB8MjPGI",
   },
 };
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={`${plusJakarta.className} antialiased`}>
-        <ThemeProvider>
-          <ToastProvider>
-            <AuthProvider>
-              <TaskProvider>{children}</TaskProvider>
-            </AuthProvider>
-          </ToastProvider>
-        </ThemeProvider>
-      </body>
-    </html>
-  );
-}
